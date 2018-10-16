@@ -1,6 +1,6 @@
 # Suggestion
 
-En se basant sur le format de [Laminar](#Laminar), on peut en plus ajouter
+En se basant sur le format de [Laminar](#laminar), on peut en plus ajouter
 
 ## définition d'horaires d'activation:
 * activationTimes: [ "1000-1200", "1-6:0800-1200", "1:0600-0800" ]

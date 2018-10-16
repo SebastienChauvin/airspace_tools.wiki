@@ -1,5 +1,15 @@
-== Existing tools ==
+# Suggestion
 
+En se basant sur le format de [Laminar](#Laminar), on peut en plus ajouter
+
+## définition d'horaires d'activation:
+* activationTimes: [ "1000-1200", "1-6:0800-1200", "1:0600-0800" ]
+* Where 1000-1200 : Activation times in UTC 10:00 to 12:00
+* and 1: prefix can be used to specify day of the week (1 is Monday, 7 Sunday) or a day range: (1,6 is Monday to Saturday)
+
+# Existing formats
+
+## FME
 [FME](https://www.safe.com/fme/fme-desktop/trial-download/download.php)
 ```			
 {
@@ -22,6 +32,7 @@
 },
 ```
 
+## Laminar
 [Laminar Data](https://developer.laminardata.aero/documentation/notamdata/v2)
 ```
     {
@@ -48,22 +59,7 @@
                   -106.3642,
                   41.2489
                 ],
-                [
-                  -106.8456,
-                  41.1083
-                ],
-                [
-                  -106.82,
-                  40.8744
-                ],
-                [
-                  -106.1453,
-                  40.9864
-                ],
-                [
-                  -106.3642,
-                  41.2489
-                ]
+                ...
               ]
             ]
           }
